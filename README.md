@@ -36,3 +36,8 @@ The project uses a sample dataset containing 24 expense records with details suc
 
 ## Conclusion
 This project demonstrates how Python can be used to analyze personal expenses and understand spending patterns through data visualization.
+
+## Internship Details
+Internship ID: CIS827
+Internship Program: INTERND
+Project Name: Personal Expense Analytics
