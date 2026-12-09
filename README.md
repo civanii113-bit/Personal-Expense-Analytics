@@ -1,5 +1,7 @@
 # Personal-Expense-Analytics
 
+**Intern ID: CIS827**
+
 ## Project Overview
 Personal Expense Analytics is a beginner-friendly data analytics project that analyzes personal spending using Python.
 
@@ -38,6 +40,6 @@ The project uses a sample dataset containing 24 expense records with details suc
 This project demonstrates how Python can be used to analyze personal expenses and understand spending patterns through data visualization.
 
 ## Internship Details
-Internship ID: CIS827
-Internship Program: INTERND
-Project Name: Personal Expense Analytics
+- Internship ID: CIS827
+- Internship Program: INTERND
+- Project Name: Personal Expense Analytics
